@@ -1,0 +1,22 @@
+{
+  "name": "Roma Home Estudio & Academy",
+  "short_name": "Roma",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/roma-home-estudio-academy/",
+  "scope": "/roma-home-estudio-academy/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/roma-home-estudio-academy/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/roma-home-estudio-academy/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
